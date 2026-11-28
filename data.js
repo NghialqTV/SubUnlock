@@ -354,7 +354,7 @@ const pages = {
   },
   "android-tamyn-robot": {
     "title": "[Android] Tamyn Robot",
-    "unlock": "https://www.mediafire.com/file/ozsdit01y31g429/%255BAndroid%255D_Tamyn_-_Robot%25282%2529.zip/file",
+    "unlock": "https://vuotlink.xyz/lY8Gp",
     "tasks": [
       {
         "type": "youtube",
