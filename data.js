@@ -384,7 +384,7 @@ const pages = {
   },
   "ios-tamyn-robot": {
     "title": "[IOS] Tamyn Robot",
-    "unlock": "https://linkx.me/V2gpXvH",
+    "unlock": "https://vuotlink.xyz/ZjaJ",
     "tasks": [
       {
         "type": "youtube",
