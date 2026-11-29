@@ -1134,7 +1134,7 @@ const pages = {
   },
   "android-tamyn-than-ki": {
     "title": "[Android] Tamyn Thần Kí",
-    "unlock": "https://linkx.me/vBNbUpUg",
+    "unlock": "https://vuotlink.xyz/sHTmek",
     "tasks": [
       {
         "type": "youtube",
@@ -2326,7 +2326,11 @@ const pages = {
         "label": "Tham Gia Telegram",
         "url": "https://t.me/+gI22PHmUi5xhMDA9"
       }
-    ]
+    ],
+    "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
+    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
+    "tele": "https://t.me/+gI22PHmUi5xhMDA9",
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   }
 };
 
