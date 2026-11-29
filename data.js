@@ -444,7 +444,7 @@ const pages = {
   },
   "ios-amily-dong-hai-long-vuong": {
     "title": "[IOS] Amily Đông Hải Long Vương",
-    "unlock": "https://linkx.me/nugngWiQ",
+    "unlock": "https://vuotlink.xyz/VZWP",
     "tasks": [
       {
         "type": "youtube",
