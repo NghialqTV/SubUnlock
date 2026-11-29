@@ -1434,7 +1434,7 @@ const pages = {
   },
   "android-tamyn-vo-song-phi-tuong": {
     "title": "[Android] Tamyn Vô Song Phi Tướng",
-    "unlock": "https://linkx.me/dbY5ujnm",
+    "unlock": "https://vuotlink.xyz/ivg",
     "tasks": [
       {
         "type": "youtube",
