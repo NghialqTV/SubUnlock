@@ -1464,7 +1464,7 @@ const pages = {
   },
   "ios-tamyn-vo-song-phi-tuong": {
     "title": "[IOS] Tamyn Vô Song Phi Tướng",
-    "unlock": "https://linkx.me/f2ZDMP",
+    "unlock": "https://vuotlink.xyz/7PMX",
     "tasks": [
       {
         "type": "youtube",
