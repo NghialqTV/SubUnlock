@@ -1104,7 +1104,7 @@ const pages = {
   },
   "ios-tamyn-than-ky-2": {
     "title": "[IOS] Tamyn Thần Ký",
-    "unlock": "https://linkx.me/SaHY",
+    "unlock": "https://vuotlink.xyz/eByq2",
     "tasks": [
       {
         "type": "youtube",
