@@ -414,7 +414,7 @@ const pages = {
   },
   "android-amily-dong-hai-long-vuong": {
     "title": "[Android] Amily Đông Hải Long Vương",
-    "unlock": "https://linkx.me/ZNxs7D",
+    "unlock": "https://vuotlink.xyz/FcI4E",
     "tasks": [
       {
         "type": "youtube",
@@ -1104,7 +1104,7 @@ const pages = {
   },
   "ios-tamyn-than-ky-2": {
     "title": "[IOS] Tamyn Thần Ký",
-    "unlock": "https://vuotlink.xyz/eByq2",
+    "unlock": "https://linkx.me/SaHY",
     "tasks": [
       {
         "type": "youtube",
@@ -1134,7 +1134,7 @@ const pages = {
   },
   "android-tamyn-than-ki": {
     "title": "[Android] Tamyn Thần Kí",
-    "unlock": "https://vuotlink.xyz/sHTmek",
+    "unlock": "https://linkx.me/vBNbUpUg",
     "tasks": [
       {
         "type": "youtube",
