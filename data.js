@@ -294,7 +294,7 @@ const pages = {
   },
   "android-edras-van-tam-kiem": {
     "title": "[Android] Edras Vấn tâm kiếm",
-    "unlock": "https://linkx.me/2wyj4m",
+    "unlock": "https://vuotlink.net/CQf4",
     "tasks": [
       {
         "type": "youtube",
@@ -2506,7 +2506,11 @@ const pages = {
         "label": "Tham Gia Telegram",
         "url": "https://t.me/+gI22PHmUi5xhMDA9"
       }
-    ]
+    ],
+    "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
+    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
+    "tele": "https://t.me/+gI22PHmUi5xhMDA9",
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   },
   "murad-6-in-1": {
     "title": "Murad 6 IN 1",
@@ -2532,7 +2536,11 @@ const pages = {
         "label": "Tham Gia Telegram",
         "url": "https://t.me/+gI22PHmUi5xhMDA9"
       }
-    ]
+    ],
+    "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
+    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
+    "tele": "https://t.me/+gI22PHmUi5xhMDA9",
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   }
 };
 
