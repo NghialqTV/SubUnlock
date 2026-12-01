@@ -2094,7 +2094,7 @@ const pages = {
   },
   "ipa-tumadam-nokey": {
     "title": "IPA TUMADAM NOKEY",
-    "unlock": "https://vuotlink.xyz/P79t6",
+    "unlock": "https://oklink.cfd/dE",
     "tasks": [
       {
         "type": "youtube",
