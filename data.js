@@ -1944,7 +1944,7 @@ const pages = {
   },
   "resources-update-26-11": {
     "title": "Resources Update 26.11",
-    "unlock": "https://vuotlink.xyz/DhNrg4",
+    "unlock": "https://oklink.cfd/DhNrg4",
     "tasks": [
       {
         "type": "youtube",
