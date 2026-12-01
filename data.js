@@ -894,7 +894,7 @@ const pages = {
   },
   "android-ios-100-skin-max-3-in-1": {
     "title": "[Android IOS] 100 Skin Max 3 IN 1",
-    "unlock": "https://linkx.me/tMwudhGF",
+    "unlock": "https://oklink.cfd/Rxn",
     "tasks": [
       {
         "type": "youtube",
