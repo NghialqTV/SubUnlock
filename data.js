@@ -2154,7 +2154,7 @@ const pages = {
   },
   "mod-100-skin-3in1": {
     "title": "Mod 100 Skin 3IN1",
-    "unlock": "https://vuotlink.xyz/Rxn",
+    "unlock": "https://oklink.cfd/Rxn",
     "tasks": [
       {
         "type": "youtube",
