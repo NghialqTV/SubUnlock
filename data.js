@@ -947,7 +947,7 @@ const pages = {
   },
   "camxa-android-ios-2": {
     "title": "CAMXA [ANDROID - IOS]",
-    "unlock": "https://vuotlink.xyz/GA26Kg",
+    "unlock": "https://oklink.cfd/kQdKLK",
     "tasks": [
       {
         "type": "youtube",
