@@ -186,30 +186,7 @@ const pages = {
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
     "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
-    "title": "",
-    "tasks": [
-      {
-        "type": "youtube",
-        "label": "Đăng Kí Kênh NghĩaLQ TV",
-        "url": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg"
-      },
-      {
-        "type": "youtube",
-        "label": "Đăng Kí Kênh Cyber Mods",
-        "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
-      },
-      {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
-      },
-      {
-        "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
-      }
-    ]
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   },
   "mod55skinv3": {
     "unlock": "https://www.mediafire.com/file/b9madhdvlg9rorw/%255BFull_N%25C3%25BAt_-_TBH_Kh%25C3%25B4ng_Tr%25C3%25B9ng%255D_Mod_Pack_55_Skin_Ver3_-_Android_IOS.zip/file",
@@ -647,7 +624,7 @@ const pages = {
   },
   "camera-xa-update-17-11": {
     "title": "Camera Xa Update 26.11",
-    "unlock": "https://oklink.cfd/kQdKLK",
+    "unlock": "https://vuotlink.xyz/kQdKLK",
     "tasks": [
       {
         "type": "youtube",
@@ -947,7 +924,7 @@ const pages = {
   },
   "camxa-android-ios-2": {
     "title": "CAMXA [ANDROID - IOS]",
-    "unlock": "https://oklink.cfd/kQdKLK",
+    "unlock": "https://vuotlink.xyz/GA26Kg",
     "tasks": [
       {
         "type": "youtube",
@@ -1847,7 +1824,7 @@ const pages = {
   },
   "android-ios-file-fix-reset-an": {
     "title": "[Android - IOS] File Fix Reset Ẩn",
-    "unlock": "https://oklink.cfd/f7k4s",
+    "unlock": "https://vuotlink.xyz/f7k4s",
     "tasks": [
       {
         "type": "youtube",
@@ -1997,7 +1974,7 @@ const pages = {
   },
   "pack-30-skin-ver1-update-27-11": {
     "title": "Pack 30 Skin Ver1 Update 27.11",
-    "unlock": "https://vuotlink.xyz/Bc5",
+    "unlock": "https://oklink.cfd/Bc5",
     "tasks": [
       {
         "type": "youtube",
