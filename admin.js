@@ -9,11 +9,6 @@
     if (typeof node.replaceChildren === 'function') node.replaceChildren();
     else while (node.firstChild) node.removeChild(node.firstChild);
   }
-  // Keep only a verified publication snapshot until GitHub Pages catches up.
-  const PUBLISHED_KEY='subunlock-last-published-v3';
-  function getPublished(){try{return JSON.parse(localStorage.getItem(PUBLISHED_KEY)||'null');}catch(_){return null;}}
-  function rememberPublished(manifest){try{localStorage.setItem(PUBLISHED_KEY,JSON.stringify({pages:copyPages(),version:manifest.version,owner:document.getElementById('repoOwner').value.trim(),repo:document.getElementById('repoName').value.trim(),branch:document.getElementById('repoBranch').value.trim(),savedAt:Date.now()}));}catch(_){}}
-
   const KINDS = {
     youtube:  {name:'YouTube',   glyph:'▶', label:'Đăng ký kênh YouTube',   hint:'Nhấn để đăng ký kênh YouTube'},
     telegram: {name:'Telegram',  glyph:'➤', label:'Tham gia nhóm Telegram', hint:'Nhấn để tham gia Telegram'},
@@ -31,16 +26,12 @@
     tele: typeof DEFAULT_TELE === 'string' ? DEFAULT_TELE : ''
   };
   let initialPages = typeof pages === 'object' && pages !== null ? JSON.parse(JSON.stringify(pages)) : {};
-  const published=getPublished();
-  // Pages deployment may lag behind the confirmed Git commit.
-  const pendingPublished=published && published.pages && published.owner === (location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : 'nghialqtv') && String(window.__subunlockManifestVersion||'')!==String(published.version) && Object.keys(published.pages).length>=Object.keys(initialPages).length && Date.now()-published.savedAt<86400000;
-  if(pendingPublished)initialPages=JSON.parse(JSON.stringify(published.pages));
   let entries = JSON.parse(JSON.stringify(initialPages));
   let selectedId = Object.hasOwn ? (Object.hasOwn(entries,'hackmenuios') ? 'hackmenuios' : Object.keys(entries)[0]) : (entries.hackmenuios ? 'hackmenuios' : Object.keys(entries)[0]);
   let autoSlug = false;
   let editing = false;
   let busy = false;
-  let baselineText = '';
+  let baselineText = window.__subunlockDataSource || '';
   const safe = value => String(value == null ? '' : value);
   function validUrl(value) {
     try { const url = new URL(safe(value).trim()); return url.hostname && (url.protocol === 'https:' || url.protocol === 'http:'); }
@@ -236,86 +227,37 @@
   async function requestGitHub(method,config,body){
     return githubApi(method,config,'contents/data.js'+(method==='GET'?'?ref='+encodeURIComponent(config.branch):''),body);
   }
-  function makeShards(){
-    const result=[];let current={};let bytes=2;
-    for(const [id,page] of Object.entries(entries)){
-      const n=new TextEncoder().encode(JSON.stringify({[id]:page})).length;
-      if(n>800000)throw Error('Một mục dữ liệu vượt 800 KB: '+id);
-      if(bytes+n>750000 && Object.keys(current).length){result.push(current);current={};bytes=2;}
-      current[id]=page;bytes+=n;
-    }
-    if(Object.keys(current).length)result.push(current);
-    if(result.length>2000)throw Error('Quá nhiều phần dữ liệu.');
-    const files=result.map((_,i)=>'part-'+String(i+1).padStart(5,'0')+'.json');
-    return {files,parts:result};
-  }
-  async function publishShards(config){
-    // Validate remote state first. A single atomic commit updates both legacy and sharded data.
-    await githubApi('GET',config,'');
-    const branch=await githubApi('GET',config,'branches/'+encodeURIComponent(config.branch));
-    const refPath='git/refs/heads/'+config.branch.split('/').map(encodeURIComponent).join('/');
-    const oldSha=branch.commit.sha;
-    const oldCommit=await githubApi('GET',config,'git/commits/'+oldSha);
-    const oldTree=await githubApi('GET',config,'git/trees/'+oldCommit.tree.sha+'?recursive=1');
-    if(oldTree.truncated)throw Error('Repository quá lớn; dừng để tránh ghi đè dữ liệu.');
-    const oldManifest=oldTree.tree.find(item=>item.path==='data/manifest.json');
-    const shardPaths=oldTree.tree.filter(item=>/^data\/part-[0-9]{5}\.json$/.test(item.path));
+  function normalizeSource(text){return text.replace(/\r\n/g,'\n').trim();}
+  async function verifiedRemote(config){
     const remote=await requestGitHub('GET',config);
-    if(!remote.content)throw Error('Không đọc được data.js trên GitHub. Dừng để bảo vệ dữ liệu.');
-    const remoteText=b64Utf8(remote.content).replace(/\r\n/g,'\n').trim();
-    const localText=(baselineText||'').replace(/\r\n/g,'\n').trim();
-    if(!oldManifest && (!localText || remoteText!==localText))
-      throw Error('data.js trên GitHub khác bản website đang mở. Hãy đồng bộ website hoặc tải bản sao trước; không tự ghi đè dữ liệu cũ.');
-    if(oldManifest){
-      const manifestResponse=await githubApi('GET',config,'contents/data/manifest.json?ref='+encodeURIComponent(config.branch));
-      if(!loadedManifestSha)throw Error('Đã có dữ liệu phân mảnh trên GitHub. Hãy nhấn KIỂM TRA KẾT NỐI trước khi đăng để xác nhận phiên bản mới nhất.');
-      if(manifestResponse.sha!==loadedManifestSha)throw Error('Dữ liệu GitHub đã thay đổi từ lần kiểm tra gần nhất. Hãy tải lại trang, kiểm tra kết nối rồi đăng lại.');
-      const manifest=JSON.parse(b64Utf8(manifestResponse.content));
-      if(manifest.count!==Object.keys(initialPages).length)
-        throw Error('Số link trên GitHub ('+manifest.count+') khác dữ liệu trang đang mở ('+Object.keys(initialPages).length+'). Dừng để tránh mất link; hãy tải lại trang.');
-    }
-    const shards=makeShards();
-    const version=Date.now().toString();
-    const changes=[];
-    for(let i=0;i<shards.files.length;i++)changes.push({path:'data/'+shards.files[i],mode:'100644',type:'blob',content:JSON.stringify(shards.parts[i])});
-    const manifest={version,count:Object.keys(entries).length,files:shards.files};
-    changes.push({path:'data/manifest.json',mode:'100644',type:'blob',content:JSON.stringify(manifest,null,2)+'\n'});
-    changes.push({path:'data.js',mode:'100644',type:'blob',content:sourceCode()});
-    for(const old of shardPaths)if(!shards.files.includes(old.path.slice(5)))changes.push({path:old.path,mode:'100644',type:'blob',sha:null});
-    const tree=await githubApi('POST',config,'git/trees',{base_tree:oldCommit.tree.sha,tree:changes});
-    const commit=await githubApi('POST',config,'git/commits',{message:'SubUnlock: cập nhật đồng bộ '+manifest.count+' link',tree:tree.sha,parents:[oldSha]});
-    await githubApi('PATCH',config,refPath,{sha:commit.sha,force:false});
-    loadedManifestSha=null;
-    baselineText=sourceCode();
-    return manifest;
+    if(!remote.sha || !remote.content || !baselineText)throw Error('Không đọc được bản gốc data.js. Hãy tải lại trang.');
+    if(normalizeSource(b64Utf8(remote.content))!==normalizeSource(baselineText))
+      throw Error('data.js trên GitHub khác bản đang mở. Hãy đợi GitHub Pages cập nhật rồi tải lại trang; không ghi đè dữ liệu mới.');
+    return remote;
   }
-  let loadedManifestSha=null;
-  async function checkManifestBaseline(){
-    try{const owner=$('repoOwner').value.trim(),repo=$('repoName').value.trim(),branch=$('repoBranch').value.trim(),token=$('githubToken').value.trim();
-      if(!owner||!repo||!token)return;
-      const response=await githubApi('GET',{owner,repo,branch,token},'contents/data/manifest.json?ref='+encodeURIComponent(branch));
-      loadedManifestSha=response.sha;
-    }catch(e){loadedManifestSha=null;}
+  async function publishData(config,content){
+    if(new TextEncoder().encode(content).length>1000000)throw Error('data.js vượt giới hạn an toàn 1 MB. Hãy sao lưu và giảm kích thước trước khi đăng.');
+    const remote=await verifiedRemote(config);
+    return requestGitHub('PUT',config,{message:'SubUnlock: cập nhật data.js',content:utf8B64(content),sha:remote.sha,branch:config.branch});
   }
   function setBusy(on){busy=on;['publishBtn','testGithubBtn','downloadBtn'].forEach(id=>{$(id).disabled=on;});}
   async function testGitHub(){
     if(busy)return;let config;try{config=getRepoParts();}catch(e){alertUser(e.message,'error');return;}
-    setBusy(true);try{await githubApi('GET',config,'');await githubApi('GET',config,'branches/'+encodeURIComponent(config.branch));const result=await requestGitHub('GET',config);await checkManifestBaseline();alertUser('Kết nối thành công! Tìm thấy data.js tại '+config.owner+'/'+config.repo+' · '+config.branch+' (SHA '+result.sha.slice(0,8)+').');}
+    setBusy(true);try{await githubApi('GET',config,'');await githubApi('GET',config,'branches/'+encodeURIComponent(config.branch));const result=await verifiedRemote(config);alertUser('Kết nối thành công! Tìm thấy data.js tại '+config.owner+'/'+config.repo+' · '+config.branch+' (SHA '+result.sha.slice(0,8)+').');}
     catch(e){alertUser(e.message,'error');}finally{setBusy(false);}
   }
   async function publishGithub(){
     if(busy || !validateAll())return;
     let config;try{config=getRepoParts();}catch(e){alertUser(e.message,'error');return;}
-    if(!window.confirm('Đăng '+Object.keys(entries).length+' link lên GitHub dưới dạng nhiều file dữ liệu?'))return;
+    if(!window.confirm('Đăng '+Object.keys(entries).length+' link vào data.js trên GitHub?'))return;
+    const content=sourceCode();
+    const snapshot=copyPages();
     setBusy(true);
     try{
-      // Recheck GitHub version before every publish.
-      if(!loadedManifestSha)await checkManifestBaseline();
-      const manifest=await publishShards(config);
-      rememberPublished(manifest);
-      initialPages=copyPages();
-      try { loadedManifestSha=await githubApi('GET',config,'contents/data/manifest.json?ref='+encodeURIComponent(config.branch)).then(x=>x.sha); } catch (_) { loadedManifestSha=null; }
-      alertUser('Đã đăng đồng bộ '+manifest.count+' link (data.js và '+manifest.files.length+' file dữ liệu). Có thể tạo và đăng link tiếp ngay; GitHub Pages cần thời gian cập nhật.');
+      await publishData(config,content);
+      baselineText=content;
+      initialPages=snapshot;
+      alertUser('Đã đăng '+Object.keys(snapshot).length+' link vào data.js. Có thể tiếp tục chỉnh sửa và đăng; GitHub Pages cần thời gian cập nhật.');
     }catch(e){alertUser('Không thể đăng: '+e.message,'error');}finally{setBusy(false);}
   }
   async function copyShareUrl(){
@@ -332,7 +274,6 @@
       if(location.pathname.split('/').filter(Boolean).length===1 && location.pathname.endsWith('admin.html'))$('repoName').value=host;
     }else{$('repoOwner').value='nghialqtv';$('repoName').value='SubUnlock';}
   }
-  async function loadBaseline(){try{const response=await fetch('data.js?_admin_source='+Date.now(),{cache:'no-store'});if(response.ok)baselineText=await response.text();}catch(_){} }
   $('newLinkBtn').addEventListener('click',makeNew);
   $('duplicateLinkBtn').addEventListener('click',duplicate);
   $('deleteLinkBtn').addEventListener('click',removeCurrent);
@@ -357,5 +298,5 @@
   $('showToken').addEventListener('click',()=>{const token=$('githubToken');token.type=token.type==='password'?'text':'password';$('showToken').textContent=token.type==='password'?'Hiện':'Ẩn';});
   setupRepoDefaults();
   if(!selectedId){entries['link-moi']={unlock:'',tasks:fallbackTasks(DEFAULTS)};selectedId='link-moi';}
-  displaySelected();loadBaseline();if(pendingPublished)alertUser('Đã giữ dữ liệu đăng thành công gần nhất trên thiết bị để tránh mất link khi GitHub Pages chưa cập nhật.','warn');
+  displaySelected();
 })();

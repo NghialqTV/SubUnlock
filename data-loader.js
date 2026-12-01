@@ -1,30 +1,25 @@
-/* Load optional sharded data; fall back to legacy data.js if no manifest exists. */
+/* Single source of truth: data.js. Execute exactly the source used for the admin baseline. */
 (async function () {
+  function load(src) {
+    return new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src=src;script.onload=resolve;script.onerror=()=>reject(Error('Không tải được '+src));
+      document.body.appendChild(script);
+    });
+  }
   try {
-    const response = await fetch('data/manifest.json?v=' + Date.now(), {cache:'no-store'});
-    if (response.ok) {
-      const manifest = await response.json();
-      if (!Array.isArray(manifest.files) || manifest.files.length > 2000) throw Error('Invalid manifest');
-      const parts = await Promise.all(manifest.files.map(async filename => {
-        if (!/^part-[0-9]{5}\.json$/.test(filename)) throw Error('Invalid part filename');
-        const r=await fetch('data/'+filename+'?v='+encodeURIComponent(manifest.version || ''),{cache:'no-store'});
-        if (!r.ok) throw Error('Cannot load '+filename);
-        return r.json();
-      }));
-      const merged=Object.create(null);
-      for (const part of parts) {
-        if (!part || typeof part!=='object' || Array.isArray(part)) throw Error('Invalid part');
-        for(const [id,value] of Object.entries(part)) {
-          if(Object.prototype.hasOwnProperty.call(merged,id)) throw Error('Duplicate ID '+id);
-          merged[id]=value;
-        }
-      }
-      if(Object.keys(merged).length!==manifest.count) throw Error('Incomplete dataset');
-      window.__subunlockManifestVersion=String(manifest.version||'');
-      pages=merged;
-    }
-  } catch(e) { console.error('Data shards could not be loaded. Using legacy fallback.',e); }
-  const script=document.createElement('script');
-  script.src=document.body.dataset.adminPage==='yes'?'admin.js?v=shards-v3':'app.js?v=shards-v3';
-  document.body.appendChild(script);
+    const response=await fetch('data.js?v='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw Error('HTTP '+response.status);
+    const source=await response.text();
+    const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
+    try{await load(url);}finally{URL.revokeObjectURL(url);}
+    if(typeof pages!=='object'||!pages||Array.isArray(pages))throw Error('data.js không hợp lệ');
+    window.__subunlockDataSource=source;
+    await load(document.body.dataset.adminPage==='yes'?'admin.js?v=datajs-only-v1':'app.js?v=datajs-only-v1');
+  }catch(e){
+    console.error(e);
+    const notice=document.getElementById('notice')||document.createElement('p');
+    notice.hidden=false;notice.textContent='Không tải được dữ liệu website. Hãy tải lại trang.';
+    if(!notice.isConnected)document.body.prepend(notice);
+  }
 })();
