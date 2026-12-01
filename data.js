@@ -2004,7 +2004,7 @@ const pages = {
   },
   "pack-55-skin-ver2-27-11": {
     "title": "Pack 55 skin ver2 27.11",
-    "unlock": "https://vuotlink.xyz/JLIO0n",
+    "unlock": "https://oklink.cfd/JLIO0n",
     "tasks": [
       {
         "type": "youtube",
