@@ -1914,7 +1914,7 @@ const pages = {
   },
   "android-ios-mod-100-skin-ver5": {
     "title": "[Android-IOS] Mod 100 Skin Ver5",
-    "unlock": "https://vuotlink.xyz/AWw4v",
+    "unlock": "https://oklink.cfd/Rxn",
     "tasks": [
       {
         "type": "youtube",
