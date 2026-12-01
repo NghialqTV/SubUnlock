@@ -834,7 +834,7 @@ const pages = {
   },
   "android-edras-full-new-20-11": {
     "title": "[Android ] Edras Full New 26.11",
-    "unlock": "https://vuotlink.xyz/CQf4",
+    "unlock": "https://vuotlink.net/CQf4",
     "tasks": [
       {
         "type": "youtube",
