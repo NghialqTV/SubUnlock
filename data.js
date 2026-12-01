@@ -647,7 +647,7 @@ const pages = {
   },
   "camera-xa-update-17-11": {
     "title": "Camera Xa Update 26.11",
-    "unlock": "https://vuotlink.xyz/kQdKLK",
+    "unlock": "https://oklink.cfd/kQdKLK",
     "tasks": [
       {
         "type": "youtube",
