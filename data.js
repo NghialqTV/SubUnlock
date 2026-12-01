@@ -186,7 +186,30 @@ const pages = {
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
     "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "title": "",
+    "tasks": [
+      {
+        "type": "youtube",
+        "label": "Đăng Kí Kênh NghĩaLQ TV",
+        "url": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg"
+      },
+      {
+        "type": "youtube",
+        "label": "Đăng Kí Kênh Cyber Mods",
+        "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+      },
+      {
+        "type": "tiktok",
+        "label": "Follow TikTok",
+        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+      },
+      {
+        "type": "telegram",
+        "label": "Tham Gia Telegram",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+      }
+    ]
   },
   "mod55skinv3": {
     "unlock": "https://www.mediafire.com/file/b9madhdvlg9rorw/%255BFull_N%25C3%25BAt_-_TBH_Kh%25C3%25B4ng_Tr%25C3%25B9ng%255D_Mod_Pack_55_Skin_Ver3_-_Android_IOS.zip/file",
@@ -1824,7 +1847,7 @@ const pages = {
   },
   "android-ios-file-fix-reset-an": {
     "title": "[Android - IOS] File Fix Reset Ẩn",
-    "unlock": "https://vuotlink.xyz/f7k4s",
+    "unlock": "https://oklink.cfd/f7k4s",
     "tasks": [
       {
         "type": "youtube",
