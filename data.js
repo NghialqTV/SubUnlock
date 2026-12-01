@@ -2184,7 +2184,7 @@ const pages = {
   },
   "pack-5-skin-aov-hok": {
     "title": "Pack 5 Skin AOV + HOK",
-    "unlock": "https://vuotlink.xyz/5DAcQI",
+    "unlock": "https://oklink.cfd/5DAcQI",
     "tasks": [
       {
         "type": "youtube",
