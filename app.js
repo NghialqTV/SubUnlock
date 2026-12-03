@@ -1,8 +1,7 @@
-/* SubUnlock — GET KEY AOV layout + exactly two ad opportunities
- * Ad #1: first tap anywhere on the page (one time per tab session).
- * Ad #2: click the unlock button after all tasks are completed.
- * No ads between tasks. Task returns are recorded locally; external follows
- * are not independently verified by a static GitHub Pages website.
+/* SubUnlock — exactly two ad opportunities:
+ * 1) First Cyber Mods tap; the next tap opens the YouTube subscribe page.
+ * 2) Unlock tap after all tasks are complete.
+ * The ad picker is side-effect free so one tap can never open two ads.
  */
 (function () {
   'use strict';
@@ -11,7 +10,7 @@
   const params = new URLSearchParams(window.location.search);
   const id = (params.get('id') || params.get('page') || 'hackmenuios').trim();
   const pageData = typeof pages !== 'undefined' ? pages[id] : null;
-  const STATE_KEY = 'subunlock-session-v18-cyber-download-gates:' + id;
+  const STATE_KEY = 'subunlock-session-v19-cyber-subscribe:' + id;
   const SESSION_TTL_MS = 3 * 60 * 1000;
   const GUIDE_URL = 'https://youtu.be/kQGxcf2Pdc4?si=te-oGDi81xcU6lLL';
   const $ = id => document.getElementById(id);
@@ -164,14 +163,6 @@
     const list = Array.isArray(window.TIKTOK_AD_LINKS) ? window.TIKTOK_AD_LINKS.filter(validUrl) : [];
     return list.length ? list[Math.floor(Math.random() * list.length)] : '';
   }
-  function openAdPopup(url) {
-    if (!validUrl(url)) return false;
-    let tab = null;
-    try { tab = window.open(url, '_blank'); } catch (_) {}
-    if (!tab) return false;
-    try { tab.opener = null; } catch (_) {}
-    return true;
-  }
   function openExternal(url) {
     if (!validUrl(url)) return false;
     let tab = null;
@@ -179,6 +170,17 @@
     if (tab) { try { tab.opener = null; } catch (_) {} }
     else window.location.assign(url);
     return true;
+  }
+  function youtubeSubscribeUrl(url) {
+    if (!validUrl(url)) return url;
+    try {
+      const parsed = new URL(url);
+      if (/(^|\.)youtube\.com$/i.test(parsed.hostname)) {
+        parsed.searchParams.set('sub_confirmation', '1');
+        return parsed.href;
+      }
+    } catch (_) {}
+    return url;
   }
   function navigateTo(url) {
     if (!validUrl(url)) {
@@ -316,26 +318,31 @@
       notify('Liên kết nhiệm vụ chưa được cấu hình hợp lệ.');
       return;
     }
-    // Cyber Mods: first press opens one ad; second press opens YouTube.
     const isCyber = /cyber\s*mods?/i.test(task.label) ||
       (task.type === 'youtube' && validUrl(pageData.cyberMods) && destination === pageData.cyberMods);
+
+    // First Cyber Mods tap: launch one ad only. If ads are disabled, continue to YouTube.
     if (isCyber && !state.cyberAdReady) {
       const adUrl = pickAdUrl();
+      state.cyberAdReady = true;
+      persist();
       if (validUrl(adUrl)) {
-        state.cyberAdReady = true;
-        persist();
-        notify('Quảng cáo đã mở. Quay lại trang và bấm lần nữa để thực hiện nhiệm vụ Cyber Mods.');
-        navigateTo(adUrl);
+        const button = $('task' + step);
+        if (button) {
+          button.disabled = true;
+          setTimeout(() => { if (!state.done[step - 1]) button.disabled = false; }, 900);
+        }
+        notify('Quảng cáo đã mở. Quay lại trang và nhấn Cyber Mods lần nữa để đăng ký kênh.');
+        openExternal(adUrl);
         return;
       }
-      notify('Chưa có liên kết quảng cáo hợp lệ.');
-      return;
     }
+
     if (state.pendingStep === step) {
       if (state.didLeave) return;
       state.pendingAt = Date.now();
       persist();
-      navigateTo(destination);
+      openExternal(isCyber ? youtubeSubscribeUrl(destination) : destination);
       return;
     }
     state.pendingStep = step;
@@ -343,7 +350,7 @@
     state.didLeave = false;
     persist();
     render();
-    navigateTo(destination);
+    openExternal(isCyber ? youtubeSubscribeUrl(destination) : destination);
   }
 
   function recordDeparture() {
@@ -379,26 +386,6 @@
     }, remaining);
   }
 
-  // Ad #1 is tied only to the Follow TikTok task, never to arbitrary page taps.
-  function launchFollowTaskAd() {
-    if (state.firstAdLaunched) return 'already';
-    const adUrl = pickAdUrl();
-    if (!validUrl(adUrl)) {
-      notify('Chưa có link quảng cáo hợp lệ trong data/tiktok_ads.js.');
-      return 'missing';
-    }
-    state.firstAdLaunched = true;
-    if (openAdPopup(adUrl)) {
-      persist();
-      return 'popup';
-    }
-    // Popup blocked: show the ad in this tab, then open TikTok automatically
-    // when the user returns to the task page.
-    state.followAdPendingAfterReturn = true;
-    persist();
-    navigateTo(adUrl);
-    return 'same-tab';
-  }
 
   function openUnlock() {
     if (countDone() !== totalTasks) {
@@ -412,12 +399,14 @@
     const button = $('openBtn');
     if (button) button.disabled = true;
 
-    // First press: one advertisement in this tab. Second press: actual link.
+    // The unlock flow uses the second ad opportunity; an empty ad list disables ads.
     if (!state.unlockAdReady) {
       const adUrl = pickAdUrl();
       if (!validUrl(adUrl)) {
+        state.unlockAdReady = true;
+        persist();
         if (button) button.disabled = false;
-        notify('Chưa có liên kết quảng cáo hợp lệ.');
+        window.location.assign(pageData.unlock);
         return;
       }
       state.unlockAdReady = true;

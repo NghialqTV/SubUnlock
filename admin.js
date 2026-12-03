@@ -1,4 +1,4 @@
-/* SubUnlock Studio – local editing + explicit GitHub Contents API publishing.
+/* SubUnlock Studio – local editing + atomic Git Data API publishing.
  * No embedded password or token. A token is NEVER persisted, exported or logged.
  */
 (function () {
@@ -31,8 +31,10 @@
   let autoSlug = false;
   let editing = false;
   let busy = false;
-  let baselineText = window.__subunlockDataSource || '';
   const safe = value => String(value == null ? '' : value);
+  let baselineText = window.__subunlockDataSource || '';
+  let baselineAdsText = window.__subunlockAdsSource || '';
+  let adLinks = Array.isArray(window.TIKTOK_AD_LINKS) ? window.TIKTOK_AD_LINKS.map(value => safe(value).trim()) : [];
   function validUrl(value) {
     try { const url = new URL(safe(value).trim()); return url.hostname && (url.protocol === 'https:' || url.protocol === 'http:'); }
     catch (_) { return false; }
@@ -113,6 +115,30 @@
       [inputLabel,inputUrl].forEach(el=>el.addEventListener('input',()=>{storeCurrent();refreshPreview();}));
     });
   }
+  function readAdEditor() {
+    return [...$('adEditorList').querySelectorAll('.ad-url')].map(input => input.value.trim());
+  }
+  function renderAdEditor(links) {
+    adLinks = links.slice();
+    const list = $('adEditorList'); clearChildren(list);
+    $('adCount').textContent = String(adLinks.length);
+    adLinks.forEach((url,index) => {
+      const row = document.createElement('article'); row.className = 'ad-editor';
+      const input = document.createElement('input'); input.className = 'ad-url'; input.type = 'url';
+      input.inputMode = 'url'; input.autocomplete = 'off'; input.spellcheck = false;
+      input.placeholder = 'https://example.com/ad'; input.value = safe(url);
+      input.setAttribute('aria-label','Ad URL '+(index+1));
+      const actions = document.createElement('div'); actions.className = 'actions';
+      [['up','&#8593;',index>0,'Move up'],['down','&#8595;',index<adLinks.length-1,'Move down'],['delete','&#215;',true,'Delete']].forEach(([action,glyph,enabled,label]) => {
+        const button = document.createElement('button'); button.type = 'button';
+        button.className = 'small-action'+(action==='delete'?' delete':'');
+        button.dataset.adAction = action; button.dataset.index = String(index);
+        button.disabled = !enabled; button.title = label; button.setAttribute('aria-label',label);
+        button.innerHTML = glyph; actions.appendChild(button);
+      });
+      row.append(input,actions); list.appendChild(row);
+    });
+  }
   // Edits remain in the in-memory entries object until explicit export/publish.
   // Previously this function was referenced but missing, breaking Create New Link.
   function queueAutosave() { /* no persistent draft: avoid overwriting published data */ }
@@ -127,6 +153,10 @@
   }
   function validateAll() {
     if(!storeCurrent()) return false;
+    adLinks = readAdEditor();
+    for(let i=0;i<adLinks.length;i++){
+      if(!validUrl(adLinks[i])) return alertUser('Link quang cao so '+(i+1)+' khong hop le. Hay nhap URL HTTP(S) hoac xoa dong nay.','error'),false;
+    }
     for(const [id,page] of Object.entries(entries)) {
       if(!validSlug(id)) return alertUser('ID link không hợp lệ: '+id,'error'),false;
       if(!Object.prototype.hasOwnProperty.call(initialPages,id) && !safe(page.title).trim())return alertUser('Hãy nhập tên cho link mới: '+id,'error'),false;
@@ -209,7 +239,11 @@
     const blob=new Blob([content],{type:type||'text/javascript;charset=utf-8'});
     const url=URL.createObjectURL(blob); const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
   }
-  function exportFile(){if(!validateAll())return;downloadFile('data.js',sourceCode());alertUser('Đã tải data.js. Hãy tải file này lên đúng vị trí data.js trong repository GitHub Pages để cập nhật website.');}
+  function adsSourceCode(){
+    return '// SubUnlock ad links. Managed from admin.html.\nwindow.TIKTOK_AD_LINKS = '+JSON.stringify(readAdEditor(),null,2)+';\n';
+  }
+  function exportFile(){if(!validateAll())return;downloadFile('data.js',sourceCode());alertUser('Da tai data.js. Hay upload de len thu muc goc cua repository.');}
+  function exportAdsFile(){if(!validateAll())return;downloadFile('tiktok_ads.js',adsSourceCode());alertUser('Da tai tiktok_ads.js. Hay upload de len data/tiktok_ads.js trong repository.');}
   function utf8B64(value) {
     const bytes=new TextEncoder().encode(value);let binary='';for(let i=0;i<bytes.length;i+=8192)binary+=String.fromCharCode.apply(null,bytes.subarray(i,i+8192));return btoa(binary);
   }
@@ -224,41 +258,69 @@
     }
     return result;
   }
-  async function requestGitHub(method,config,body){
-    return githubApi(method,config,'contents/data.js'+(method==='GET'?'?ref='+encodeURIComponent(config.branch):''),body);
-  }
   function normalizeSource(text){return text.replace(/\r\n/g,'\n').trim();}
-  async function verifiedRemote(config){
-    const remote=await requestGitHub('GET',config);
-    if(!remote.sha || !remote.content || !baselineText)throw Error('Không đọc được bản gốc data.js. Hãy tải lại trang.');
-    if(normalizeSource(b64Utf8(remote.content))!==normalizeSource(baselineText))
-      throw Error('data.js trên GitHub khác bản đang mở. Hãy đợi GitHub Pages cập nhật rồi tải lại trang; không ghi đè dữ liệu mới.');
-    return remote;
+  async function remoteFile(config,path,refOverride){
+    return githubApi('GET',config,'contents/'+path+'?ref='+encodeURIComponent(refOverride || config.branch));
   }
-  async function publishData(config,content){
-    if(new TextEncoder().encode(content).length>1000000)throw Error('data.js vượt giới hạn an toàn 1 MB. Hãy sao lưu và giảm kích thước trước khi đăng.');
-    const remote=await verifiedRemote(config);
-    return requestGitHub('PUT',config,{message:'SubUnlock: cập nhật data.js',content:utf8B64(content),sha:remote.sha,branch:config.branch});
+  async function verifiedRemoteFiles(config,refOverride){
+    const [dataRemote,adsRemote]=await Promise.all([
+      remoteFile(config,'data.js',refOverride),remoteFile(config,'data/tiktok_ads.js',refOverride)
+    ]);
+    if(!dataRemote.sha || !dataRemote.content || !baselineText)throw Error('Khong doc duoc ban goc data.js. Hay tai lai trang admin.');
+    if(!adsRemote.sha || !adsRemote.content || !baselineAdsText)throw Error('Khong doc duoc ban goc data/tiktok_ads.js. Hay tai lai trang admin.');
+    if(normalizeSource(b64Utf8(dataRemote.content))!==normalizeSource(baselineText))
+      throw Error('data.js tren GitHub da thay doi. Hay tai lai trang admin; khong ghi de du lieu moi.');
+    if(normalizeSource(b64Utf8(adsRemote.content))!==normalizeSource(baselineAdsText))
+      throw Error('data/tiktok_ads.js tren GitHub da thay doi. Hay tai lai trang admin; khong ghi de du lieu moi.');
+    return {dataRemote,adsRemote};
   }
-  function setBusy(on){busy=on;['publishBtn','testGithubBtn','downloadBtn'].forEach(id=>{$(id).disabled=on;});}
+  function branchRefPath(branch){return 'git/ref/heads/'+branch.split('/').map(encodeURIComponent).join('/');}
+  async function publishFiles(config,dataContent,adsContent){
+    if(new TextEncoder().encode(dataContent).length>1000000)throw Error('data.js vuot gioi han an toan 1 MB.');
+    if(new TextEncoder().encode(adsContent).length>1000000)throw Error('tiktok_ads.js vuot gioi han an toan 1 MB.');
+    const ref=await githubApi('GET',config,branchRefPath(config.branch));
+    const parentSha=ref.object && ref.object.sha;
+    if(!parentSha)throw Error('Khong doc duoc commit dau branch.');
+    await verifiedRemoteFiles(config,parentSha);
+    const parent=await githubApi('GET',config,'git/commits/'+parentSha);
+    const [dataBlob,adsBlob]=await Promise.all([
+      githubApi('POST',config,'git/blobs',{content:dataContent,encoding:'utf-8'}),
+      githubApi('POST',config,'git/blobs',{content:adsContent,encoding:'utf-8'})
+    ]);
+    const tree=await githubApi('POST',config,'git/trees',{
+      base_tree:parent.tree.sha,
+      tree:[
+        {path:'data.js',mode:'100644',type:'blob',sha:dataBlob.sha},
+        {path:'data/tiktok_ads.js',mode:'100644',type:'blob',sha:adsBlob.sha}
+      ]
+    });
+    const commit=await githubApi('POST',config,'git/commits',{
+      message:'SubUnlock: update links and ad URLs',tree:tree.sha,parents:[parentSha]
+    });
+    await githubApi('PATCH',config,branchRefPath(config.branch),{sha:commit.sha,force:false});
+    return commit;
+  }
+  function setBusy(on){busy=on;['publishBtn','testGithubBtn','downloadBtn','downloadAdsBtn'].forEach(id=>{$(id).disabled=on;});}
   async function testGitHub(){
     if(busy)return;let config;try{config=getRepoParts();}catch(e){alertUser(e.message,'error');return;}
-    setBusy(true);try{await githubApi('GET',config,'');await githubApi('GET',config,'branches/'+encodeURIComponent(config.branch));const result=await verifiedRemote(config);alertUser('Kết nối thành công! Tìm thấy data.js tại '+config.owner+'/'+config.repo+' · '+config.branch+' (SHA '+result.sha.slice(0,8)+').');}
+    setBusy(true);try{await githubApi('GET',config,'');await githubApi('GET',config,'branches/'+encodeURIComponent(config.branch));const result=await verifiedRemoteFiles(config);alertUser('Ket noi thanh cong! Da doc data.js va data/tiktok_ads.js tai '+config.owner+'/'+config.repo+' - '+config.branch+'.');}
     catch(e){alertUser(e.message,'error');}finally{setBusy(false);}
   }
   async function publishGithub(){
     if(busy || !validateAll())return;
     let config;try{config=getRepoParts();}catch(e){alertUser(e.message,'error');return;}
-    if(!window.confirm('Đăng '+Object.keys(entries).length+' link vào data.js trên GitHub?'))return;
+    if(!window.confirm('Dang '+Object.keys(entries).length+' link va '+readAdEditor().length+' link quang cao len GitHub trong mot commit?'))return;
     const content=sourceCode();
+    const adsContent=adsSourceCode();
     const snapshot=copyPages();
     setBusy(true);
     try{
-      await publishData(config,content);
+      await publishFiles(config,content,adsContent);
       baselineText=content;
+      baselineAdsText=adsContent;
       initialPages=snapshot;
-      alertUser('Đã đăng '+Object.keys(snapshot).length+' link vào data.js. Có thể tiếp tục chỉnh sửa và đăng; GitHub Pages cần thời gian cập nhật.');
-    }catch(e){alertUser('Không thể đăng: '+e.message,'error');}finally{setBusy(false);}
+      alertUser('Da dang '+Object.keys(snapshot).length+' link va '+readAdEditor().length+' link quang cao. GitHub Pages can mot chut thoi gian de cap nhat.');
+    }catch(e){alertUser('Khong the dang: '+e.message,'error');}finally{setBusy(false);}
   }
   async function copyShareUrl(){
     const value=$('shareUrl').value;
@@ -291,7 +353,21 @@
     tasks.push({type:kind,label:KINDS[kind].label,url:''});renderTaskEditor(tasks);storeCurrent();refreshPreview();
     const last=$('taskEditorList').lastElementChild;last.scrollIntoView({block:'nearest',behavior:'smooth'});last.querySelector('.task-url').focus();
   });
+  $('addAdBtn').addEventListener('click',()=>{
+    adLinks=readAdEditor();adLinks.push('');renderAdEditor(adLinks);
+    const last=$('adEditorList').lastElementChild;if(last){last.scrollIntoView({block:'nearest',behavior:'smooth'});last.querySelector('.ad-url').focus();}
+  });
+  $('adEditorList').addEventListener('input',()=>{adLinks=readAdEditor();$('adCount').textContent=String(adLinks.length);});
+  $('adEditorList').addEventListener('click',event=>{
+    const button=event.target.closest('[data-ad-action]');if(!button)return;
+    const index=Number(button.dataset.index);adLinks=readAdEditor();
+    if(button.dataset.adAction==='delete')adLinks.splice(index,1);
+    else if(button.dataset.adAction==='up'&&index>0)[adLinks[index-1],adLinks[index]]=[adLinks[index],adLinks[index-1]];
+    else if(button.dataset.adAction==='down'&&index<adLinks.length-1)[adLinks[index+1],adLinks[index]]=[adLinks[index],adLinks[index+1]];
+    renderAdEditor(adLinks);
+  });
   $('downloadBtn').addEventListener('click',exportFile);
+  $('downloadAdsBtn').addEventListener('click',exportAdsFile);
   $('testGithubBtn').addEventListener('click',testGitHub);
   $('publishBtn').addEventListener('click',publishGithub);
   $('copyUrlBtn').addEventListener('click',copyShareUrl);
@@ -299,4 +375,5 @@
   setupRepoDefaults();
   if(!selectedId){entries['link-moi']={unlock:'',tasks:fallbackTasks(DEFAULTS)};selectedId='link-moi';}
   displaySelected();
+  renderAdEditor(adLinks);
 })();

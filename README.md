@@ -30,30 +30,30 @@ Ví dụ nếu repository có tên `SubUnlock` và username là `nghialqtv`, đ�
 - Khi chỉnh sửa một ID cũ, link được cấu hình nhiệm vụ riêng. Những ID chưa được chỉnh vẫn sử dụng 4 nhiệm vụ truyền thống.
 - Khi xuất/đăng, hệ thống kiểm tra URL HTTP(S), ID và số lượng nhiệm vụ.
 - **Lưu bản nháp** chỉ lưu vào trình duyệt đang mở và có thể khôi phục, **không cập nhật GitHub**.
-- Khi đăng trực tiếp, trước tiên GitHub API lấy SHA mới nhất của `data.js`. Nếu nội dung GitHub đã thay đổi từ lúc mở quản trị, hệ thống **cảnh báo trước khi ghi đè**, phòng tránh mất dữ liệu.
-- Các file quảng cáo TikTok tiếp tục là `data/tiktok_ads.js` và `tiktok_ads/tiktok-gate.js`. Chúng **không** bị chỉnh sửa bởi trang quản trị link.
+- Khi đăng trực tiếp, hệ thống đối chiếu nội dung hiện tại của cả `data.js` và `data/tiktok_ads.js` với phiên bản đã tải. Nếu một trong hai file thay đổi từ lúc mở quản trị, hệ thống **cảnh báo và không ghi đè**. Hai file được phát hành trong cùng một commit Git.
+- Trang quản trị có thêm mục **Quản lý link quảng cáo** để thêm, sửa, xóa và sắp xếp URL trong `data/tiktok_ads.js`. Khi đăng GitHub, `data.js` và `data/tiktok_ads.js` được cập nhật trong cùng một commit. Có thể tải riêng từng file nếu muốn upload thủ công.
 
 ## 4. Trang mở khóa cho khách – HAI LƯỢT QUẢNG CÁO CỐ ĐỊNH
 
 - Giao diện công khai theo mẫu GET KEY AOV: nền đen Dark Mode, logo Liên Quân, thanh tiến độ, các thẻ nhiệm vụ Dark Mode tách biệt bằng khoảng cách, viền và bóng nổi; nút Mở Khóa Link Chính.
 - Mặc định có 4 nhiệm vụ theo thứ tự: Đăng Kí Kênh NghĩaLQ TV → Đăng Kí Kênh Cyber Mods → Follow TikTok → Tham Gia Telegram.
-- **Quảng cáo lần 1:** chỉ mở khi người dùng nhấn nhiệm vụ Follow TikTok. Quảng cáo mở ở tab mới trước khi website điều hướng sang TikTok; nếu popup bị chặn, quảng cáo mở trong tab hiện tại rồi khi quay lại website sẽ tự mở link Follow TikTok.
-- Các nhiệm vụ mở trực tiếp YouTube, TikTok hoặc Telegram; quay lại website thì nhiệm vụ được ghi nhận. **Không có quảng cáo chen giữa các nhiệm vụ.**
-- **Quảng cáo lần 2:** chỉ xuất hiện khi người dùng đã hoàn thành tất cả nhiệm vụ và nhấn **Mở Khóa Link Chính**. Nếu mở được tab quảng cáo, link chính tiếp tục mở ở tab hiện tại. Nếu trình duyệt chặn popup, quảng cáo mở ở tab hiện tại và website tự tiếp tục đến link chính khi người dùng quay lại.
+- **Quảng cáo lần 1:** nhấn Cyber Mods lần đầu sẽ mở đúng một quảng cáo. Quay lại trang và nhấn Cyber Mods lần nữa sẽ mở trang YouTube của kênh với tham số yêu cầu xác nhận đăng ký.
+- Các nhiệm vụ khác mở liên kết tương ứng; quay lại website thì nhiệm vụ được ghi nhận. **Không có quảng cáo chen giữa các nhiệm vụ.**
+- **Quảng cáo lần 2:** chỉ xuất hiện khi người dùng đã hoàn thành tất cả nhiệm vụ và nhấn **Mở Khóa Link Chính**. Sau khi xem quảng cáo, người dùng nhấn lại nút để mở link chính. Nếu danh sách quảng cáo trống, website bỏ qua quảng cáo và mở đích trực tiếp.
 - Tiến độ được lưu trong `sessionStorage` của tab hiện tại để giữ bước khi quay lại từ nền tảng bên ngoài. Tải lại trang sẽ reset về 0/4; phiên cũng tự reset sau 3 phút kể từ lúc tải trang. Quay lại từ YouTube/TikTok/Telegram trong vòng 3 phút vẫn giữ tiến độ.
 - **Quan trọng:** GitHub Pages tĩnh không thể xác minh YouTube đã subscribe, TikTok đã follow hay Telegram đã tham gia. Website chỉ ghi nhận người dùng đã mở liên kết nhiệm vụ và quay lại. Muốn xác thực thật cần API và quyền truy cập phù hợp.
 - Một số trình duyệt tích hợp hoặc chế độ riêng tư có thể hạn chế popup, sessionStorage hoặc universal links; không thể cam kết 100% trên mọi phiên bản.
 
 ## 5. Tình trạng kiểm thử
 
-Đã kiểm tra cú pháp JavaScript bằng `node --check` cho `app.js`, `data.js`, `tiktok-gate.js` và `admin.js`. Chưa đăng GitHub thật và chưa kiểm thử trực tiếp trên thiết bị iOS/Android thực tế. Hãy thử trên trình duyệt điện thoại sau khi GitHub Pages triển khai; popup có thể bị chặn tùy cài đặt trình duyệt, khi đó website dùng điều hướng cùng tab làm phương án dự phòng.
+Đã kiểm tra cú pháp JavaScript bằng `node --check` cho `app.js`, `data.js`, `data-loader.js`, `tiktok_ads/tiktok-gate.js` và `admin.js`. Chưa đăng GitHub thật và chưa kiểm thử trực tiếp trên thiết bị iOS/Android thực tế. Hãy thử trên trình duyệt điện thoại sau khi GitHub Pages triển khai; popup có thể bị chặn tùy cài đặt trình duyệt, khi đó website dùng điều hướng cùng tab làm phương án dự phòng.
 
 ## 6. Cập nhật bản GET KEY AOV – hai lượt quảng cáo
 
 - `index.html`: bố cục GET KEY AOV và danh sách nhiệm vụ dạng hàng.
 - `style.css`: giao diện Dark Mode đen/xám, thẻ nhiệm vụ tách biệt, màu hoàn thành xanh lá, thanh tiến độ xanh dương.
-- `app.js`: xử lý 4 nhiệm vụ tuần tự, quảng cáo lần 1 tại Follow TikTok, quảng cáo lần 2 tại nút mở khóa và reset phiên khi tải lại hoặc đủ 3 phút.
-- `data.js`: cấu hình link nhiệm vụ và link mở khóa; `data/tiktok_ads.js`: danh sách link quảng cáo.
+- `app.js`: xử lý nhiệm vụ tuần tự, quảng cáo lần 1 tại Cyber Mods, quảng cáo lần 2 tại nút mở khóa; mở YouTube bằng tab ngoài và thêm `sub_confirmation=1` cho kênh Cyber Mods.
+- `data.js`: cấu hình link nhiệm vụ và link mở khóa; `data/tiktok_ads.js`: danh sách link quảng cáo được chỉnh trong Admin.
 - Giải nén ZIP và upload toàn bộ nội dung `SubUnlock-main/` lên GitHub Pages, ghi đè các file tương ứng.
 - Nếu website vẫn chạy phiên bản cũ, kiểm tra GitHub Pages đã triển khai và làm mới cache trình duyệt.
 
@@ -70,3 +70,11 @@ Ví dụ nếu repository có tên `SubUnlock` và username là `nghialqtv`, đ�
 Phiên bản này tải `data/manifest.json` và các file `data/part-00001.json`, ...; nếu chưa có manifest, trang vẫn sử dụng `data.js` cũ. Admin đăng nhiều file trong **một Git commit nguyên tử** thông qua Git Data API; tránh lỗi giới hạn 1 MB/file của Contents API. Mỗi phần dưới khoảng 750 KB. Trước lần đăng, hãy nhấn **Kiểm tra kết nối** để ghi nhận SHA manifest hiện tại; sau mỗi lần đăng hãy tải lại trang và kiểm tra kết nối lại. Chỉ dùng một admin tại một thời điểm; GitHub từ chối cập nhật non-fast-forward nếu có thay đổi đồng thời.
 
 **Triển khai:** Upload tất cả file mã nguồn mới (đặc biệt `data-loader.js`, `admin.js`, `admin.html`, `index.html` và `data.js`) lên GitHub trước; sau đó vào admin, kiểm tra kết nối rồi đăng. Không đặt GitHub token vào repository hoặc trong các file JS. Dữ liệu phân mảnh được tải song song khi mở website; rất nhiều file có thể ảnh hưởng tốc độ tải. Nên sao lưu repository trước khi dùng.
+
+
+## Bản cập nhật Admin và quảng cáo (04/12/2026)
+- Admin có trình quản lý URL quảng cáo: thêm, sửa, xóa, đổi thứ tự; hỗ trợ tải riêng `data.js` và `tiktok_ads.js`.
+- Đăng GitHub tạo một commit chứa đồng thời `data.js` và `data/tiktok_ads.js`; kiểm tra cả hai file trước khi ghi để tránh ghi đè thay đổi từ xa.
+- Bộ chọn quảng cáo không tự mở cửa sổ; `app.js` là nơi duy nhất điều hướng quảng cáo, tránh một lần nhấn mở hai quảng cáo.
+- Cyber Mods: lần nhấn đầu mở quảng cáo; lần nhấn thứ hai mở YouTube với `sub_confirmation=1`. Nếu trình duyệt chặn tab mới, liên kết dùng tab hiện tại làm dự phòng.
+- Đã kiểm tra cú pháp JavaScript; vẫn cần kiểm thử thực tế trên nhiều trình duyệt Android/iOS sau khi triển khai.
