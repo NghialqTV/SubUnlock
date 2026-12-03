@@ -1719,7 +1719,7 @@ const pages = {
   },
   "android-wukong-nhoc-ti-co-hop": {
     "title": "Android | Wukong Nhóc Tì Có Hộp",
-    "unlock": "https://www.mediafire.com/file/l72q0eev4yrz2v2/Android-Ng%25E1%25BB%2599_Kh%25C3%25B4ng_Nh%25C3%25B3c_t%25C3%25AC_b%25C3%25A1_%25C4%2591%25E1%25BA%25A1o.zip/file",
+    "unlock": "https://oklink.cfd/Lpk",
     "tasks": [
       {
         "type": "youtube",
