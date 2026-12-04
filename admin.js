@@ -274,7 +274,7 @@
       throw Error('data/tiktok_ads.js tren GitHub da thay doi. Hay tai lai trang admin; khong ghi de du lieu moi.');
     return {dataRemote,adsRemote};
   }
-  function branchRefPath(branch){return 'git/ref/heads/'+branch.split('/').map(encodeURIComponent).join('/');}
+  function branchRefPath(branch){return 'git/refs/heads/'+branch.split('/').map(encodeURIComponent).join('/');}
   async function publishFiles(config,dataContent,adsContent){
     if(new TextEncoder().encode(dataContent).length>1000000)throw Error('data.js vuot gioi han an toan 1 MB.');
     if(new TextEncoder().encode(adsContent).length>1000000)throw Error('tiktok_ads.js vuot gioi han an toan 1 MB.');
