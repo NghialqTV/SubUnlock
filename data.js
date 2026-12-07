@@ -38,8 +38,8 @@ const pages = {
     "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   },
   "ios-edras-van-tam-kiem": {
-    "title": "[IOS] Edras Vấn Tâm Kiếm",
-    "unlock": "https://oklink.cfd/HZu",
+    "title": "[IOS] Edras Vấn Tâm Kiếm Full",
+    "unlock": "https://gofile.io/d/ME9Nyo3F",
     "tasks": [
       {
         "type": "youtube",
