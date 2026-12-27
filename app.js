@@ -10,7 +10,7 @@
   const params = new URLSearchParams(window.location.search);
   const id = (params.get('id') || params.get('page') || 'hackmenuios').trim();
   const pageData = typeof pages !== 'undefined' ? pages[id] : null;
-  const STATE_KEY = 'subunlock-session-v19-cyber-subscribe:' + id;
+  const STATE_KEY = 'subunlock-session-v20-telegram:' + id;
   const SESSION_TTL_MS = 3 * 60 * 1000;
   const GUIDE_URL = 'https://youtu.be/kQGxcf2Pdc4?si=te-oGDi81xcU6lLL';
   const $ = id => document.getElementById(id);
@@ -55,18 +55,12 @@
   }
 
   const allowedTypes = ['youtube','tiktok','telegram','discord','facebook','instagram','zalo','custom'];
-  const legacyTasks = [
-    {type:'youtube',label:'Đăng Kí Kênh NghĩaLQ TV',url:pageData.sub,description:'Mở YouTube để đăng ký kênh'},
-    {type:'youtube',label:'Đăng Kí Kênh Cyber Mods',url:pageData.cyberMods,description:'Mở YouTube để đăng ký kênh'},
-    {type:'tiktok',label:'Follow TikTok',url:pageData.followTikTok,description:'Mở TikTok để theo dõi'},
-    {type:'telegram',label:'Tham Gia Telegram',url:pageData.tele,description:'Mở Telegram để tham gia nhóm'}
-  ];
   const taskDefinitions = (Array.isArray(pageData.tasks) && pageData.tasks.length >= 1 && pageData.tasks.length <= 8
-    ? pageData.tasks : legacyTasks).map(task => ({
+    ? pageData.tasks : defaultUnlockTasks(pageData)).map(task => ({
       type: allowedTypes.includes(task.type) ? task.type : 'custom',
       label: String(task.label || 'Mở liên kết nhiệm vụ'),
       url: task.url,
-      description: task.description || 'Nhấn để mở liên kết nhiệm vụ'
+      description: task.description || (task.type === 'telegram' ? 'Mở Telegram để tham gia nhóm' : 'Nhấn để mở liên kết nhiệm vụ')
     }));
   const totalTasks = taskDefinitions.length;
   const targets = taskDefinitions.map(task => task.url);
@@ -107,7 +101,7 @@
   function restore() {
     const navigationType = getNavigationType();
     // A manual reload or a fresh visit starts a clean task run. Back/forward
-    // navigation is preserved so returning from YouTube/TikTok does not lose progress.
+    // navigation is preserved so returning from YouTube/Telegram does not lose progress.
     // Keep progress on return from an advertisement, including full reloads.
     // Session expiration still resets the workflow.
     try {

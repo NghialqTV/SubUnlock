@@ -1,3 +1,13 @@
+// The public page and admin use the same defaults for links without a task list.
+function defaultUnlockTasks(page = {}) {
+  return [
+    {type:'youtube', label:'Đăng Kí Kênh NghĩaLQ TV', url:page.sub || DEFAULT_SUB},
+    {type:'youtube', label:'Đăng Kí Kênh Cyber Mods', url:page.cyberMods || CYBER_MODS_URL},
+    {type:'telegram', label:'Tham gia nhóm Telegram 1', url:page.tele || DEFAULT_TELE},
+    {type:'telegram', label:'Tham gia nhóm Telegram 2', url:page.tele2 || DEFAULT_TELE_2}
+  ];
+}
+
 /* Load the exact published sources, then start the public app or admin. */
 (async function () {
   function load(src) {
@@ -25,9 +35,9 @@
       await executeSource(adsSource);
       if(!Array.isArray(window.TIKTOK_AD_LINKS))throw Error('Invalid ad links');
       window.__subunlockAdsSource=adsSource;
-      await load('admin.js?v=20261204-v1');
+      await load('admin.js?v=20261228-telegram');
     }else{
-      await load('app.js?v=20261204-v1');
+      await load('app.js?v=20261228-telegram');
     }
   }catch(e){
     console.error(e);

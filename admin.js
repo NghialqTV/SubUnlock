@@ -22,7 +22,7 @@
   const DEFAULTS = {
     sub: typeof DEFAULT_SUB === 'string' ? DEFAULT_SUB : '',
     cyberMods: typeof CYBER_MODS_URL === 'string' ? CYBER_MODS_URL : '',
-    followTikTok: typeof DEFAULT_TIKTOK === 'string' ? DEFAULT_TIKTOK : '',
+    tele2: DEFAULT_TELE_2,
     tele: typeof DEFAULT_TELE === 'string' ? DEFAULT_TELE : ''
   };
   let initialPages = typeof pages === 'object' && pages !== null ? JSON.parse(JSON.stringify(pages)) : {};
@@ -49,15 +49,7 @@
     while (Object.prototype.hasOwnProperty.call(entries,slug) && slug !== excludeId) slug = slugify(value).slice(0,55) + '-' + n++;
     return slug;
   }
-  function fallbackTasks(page) {
-    return [
-      {type:'youtube',label:'Đăng Kí Kênh NghĩaLQ TV',url:page.sub || DEFAULTS.sub},
-      {type:'youtube',label:'Đăng Kí Kênh Cyber Mods',url:page.cyberMods || DEFAULTS.cyberMods},
-      {type:'tiktok',label:'Follow TikTok',url:page.followTikTok || DEFAULTS.followTikTok},
-      {type:'telegram',label:'Tham Gia Telegram',url:page.tele || DEFAULTS.tele}
-    ];
-  }
-  function getTasks(page) { return Array.isArray(page.tasks) ? page.tasks.map(t => ({type: KINDS[t.type] ? t.type : 'custom', label:safe(t.label), url:safe(t.url)})) : fallbackTasks(page); }
+  function getTasks(page) { return Array.isArray(page.tasks) ? page.tasks.map(t => ({type: KINDS[t.type] ? t.type : 'custom', label:safe(t.label), url:safe(t.url)})) : defaultUnlockTasks(page); }
   function copyPages() {return JSON.parse(JSON.stringify(entries));}
   function getPageUrl(id) { const url = new URL('index.html',document.baseURI); url.searchParams.set('id',id); return url.href; }
   function alertUser(message, kind) {
@@ -196,7 +188,7 @@
   function makeNew() {
     if(!storeCurrent())return;
     const id=makeUniqueSlug('link-moi');
-    entries[id]={title:'',unlock:'',tasks:fallbackTasks(DEFAULTS)};selectedId=id;autoSlug=true;
+    entries[id]={title:'',unlock:'',tasks:defaultUnlockTasks()};selectedId=id;autoSlug=true;
     hideNotice();displaySelected();$('linkTitle').focus();
     if(matchMedia('(max-width:750px)').matches)document.querySelector('.content-heading').scrollIntoView({behavior:'smooth'});
   }
@@ -224,14 +216,14 @@
     return '// SubUnlock data.js – tạo bởi SubUnlock Studio. Không cần sửa file thủ công.\n'
       +'// Quản trị tại admin.html. Các link đích và nhiệm vụ được lưu dưới đây.\n\n'
       +'const DEFAULT_SUB = '+JSON.stringify(DEFAULTS.sub)+';\n'
-      +'const DEFAULT_TIKTOK = '+JSON.stringify(DEFAULTS.followTikTok)+';\n'
       +'const DEFAULT_TELE = '+JSON.stringify(DEFAULTS.tele)+';\n'
+      +'const DEFAULT_TELE_2 = '+JSON.stringify(DEFAULTS.tele2)+';\n'
       +'const CYBER_MODS_URL = '+JSON.stringify(DEFAULTS.cyberMods)+';\n\n'
       +'const pages = '+JSON.stringify(sorted,null,2)+';\n\n'
       +'Object.keys(pages).forEach(function (key) {\n'
       +'  if (!pages[key].sub) pages[key].sub = DEFAULT_SUB;\n'
-      +'  if (!pages[key].followTikTok) pages[key].followTikTok = DEFAULT_TIKTOK;\n'
       +'  if (!pages[key].tele) pages[key].tele = DEFAULT_TELE;\n'
+      +'  if (!pages[key].tele2) pages[key].tele2 = DEFAULT_TELE_2;\n'
       +'  if (!pages[key].cyberMods) pages[key].cyberMods = CYBER_MODS_URL;\n'
       +'});\n';
   }
@@ -350,7 +342,11 @@
     const button=event.target.closest('[data-platform]');if(!button)return;
     const kind=button.dataset.platform;let tasks=readTaskEditor();
     if(tasks.length>=8){alertUser('Mỗi link có tối đa 8 nhiệm vụ.','warn');return;}
-    tasks.push({type:kind,label:KINDS[kind].label,url:''});renderTaskEditor(tasks);storeCurrent();refreshPreview();
+    const group = button.dataset.telegramGroup;
+    const label = group ? KINDS.telegram.label + ' ' + group : KINDS[kind].label;
+    const url = group === '1' ? DEFAULTS.tele : group === '2' ? DEFAULTS.tele2 : '';
+    tasks.push({type:kind, label, url});
+    renderTaskEditor(tasks);storeCurrent();refreshPreview();
     const last=$('taskEditorList').lastElementChild;last.scrollIntoView({block:'nearest',behavior:'smooth'});last.querySelector('.task-url').focus();
   });
   $('addAdBtn').addEventListener('click',()=>{
@@ -373,7 +369,7 @@
   $('copyUrlBtn').addEventListener('click',copyShareUrl);
   $('showToken').addEventListener('click',()=>{const token=$('githubToken');token.type=token.type==='password'?'text':'password';$('showToken').textContent=token.type==='password'?'Hiện':'Ẩn';});
   setupRepoDefaults();
-  if(!selectedId){entries['link-moi']={unlock:'',tasks:fallbackTasks(DEFAULTS)};selectedId='link-moi';}
+  if(!selectedId){entries['link-moi']={unlock:'',tasks:defaultUnlockTasks()};selectedId='link-moi';}
   displaySelected();
   renderAdEditor(adLinks);
 })();

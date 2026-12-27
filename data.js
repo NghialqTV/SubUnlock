@@ -2,8 +2,8 @@
 // Quản trị tại admin.html. Các link đích và nhiệm vụ được lưu dưới đây.
 
 const DEFAULT_SUB = "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg";
-const DEFAULT_TIKTOK = "https://www.tiktok.com/@ytb_nghialq_tv";
 const DEFAULT_TELE = "https://t.me/+gI22PHmUi5xhMDA9";
+const DEFAULT_TELE_2 = "https://t.me/+k2Y9FZxIdaM4NjRl";
 const CYBER_MODS_URL = "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb";
 
 const pages = {
@@ -22,20 +22,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-edras-van-tam-kiem": {
     "title": "[IOS] Edras Vấn Tâm Kiếm Full",
@@ -52,20 +52,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-tamyn-robot": {
     "title": "[Android] Tamyn Robot",
@@ -82,20 +82,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-tamyn-robot": {
     "title": "[IOS] Tamyn Robot",
@@ -112,20 +112,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-amily-dong-hai-long-vuong": {
     "title": "[Android] Amily Đông Hải Long Vương",
@@ -142,20 +142,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-amily-dong-hai-long-vuong": {
     "title": "[IOS] Amily Đông Hải Long Vương",
@@ -172,20 +172,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-billow-anh-vu-lang-hon": {
     "title": "[Android] Billow Ảnh Vụ Lang Hồn 27.11",
@@ -202,20 +202,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-billow-anh-vu-lang-hon": {
     "title": "[IOS] Billow Ảnh Vụ Lang Hồn 27.11",
@@ -232,20 +232,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-90-skin-ver-1": {
     "title": "Pack 90 skin Ver 1",
@@ -262,20 +262,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "camera-xa-update-17-11": {
     "title": "Camera Xa Update 26.11",
@@ -292,20 +292,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-ios-pack-50-skin-nghialq-tv": {
     "title": "[ Android - IOS ] PACK 50 SKIN NGHIALQ TV",
@@ -322,20 +322,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-ios-mod-map-mien-dat-hua": {
     "title": "[Android - IOS] Mod Map Miền Đất Hứa",
@@ -352,20 +352,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "144-fps-cao": {
     "title": "144 FPS CAO 27.11",
@@ -382,20 +382,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-edras-full-new-20-11": {
     "title": "[Android ] Edras Full New 26.11",
@@ -412,20 +412,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-ios-100-skin-max-3-in-1": {
     "title": "[Android IOS] 100 Skin Max 3 IN 1",
@@ -442,20 +442,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "camxa-android-ios-2": {
     "title": "CAMXA [ANDROID - IOS]",
@@ -472,20 +472,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "map-aov": {
     "title": "MAP AOV",
@@ -502,20 +502,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-aov": {
     "title": "Mod AOV",
@@ -532,20 +532,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "maphok-full-android-ios": {
     "title": "MapHOK Full Android IOS",
@@ -562,20 +562,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "aov-mod": {
     "title": "AoV Mod",
@@ -592,20 +592,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-ios-mod-pack-30-skin-ver4": {
     "title": "[ Android - IOS ] Mod Pack 30 Skin Ver4",
@@ -622,20 +622,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-tamyn-vo-song-phi-tuong": {
     "title": "[Android] Tamyn Vô Song Phi Tướng",
@@ -652,20 +652,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-tamyn-vo-song-phi-tuong": {
     "title": "[IOS] Tamyn Vô Song Phi Tướng",
@@ -682,20 +682,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "amdroid-tamyn-ki-nguyen-edras-van-tam-kiem": {
     "title": "[Amdroid] Tamyn Kỉ Nguyên - Edras Vấn Tâm Kiếm",
@@ -712,20 +712,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-ios-file-fix-reset-an": {
     "title": "[Android - IOS] File Fix Reset Ẩn",
@@ -742,20 +742,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-ios-mod-100-skin-ver5": {
     "title": "[Android-IOS] Mod 100 Skin Ver5",
@@ -772,20 +772,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "resources-update-26-11": {
     "title": "Resources Update 26.11",
@@ -802,20 +802,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-30-skin-ver1-update-27-11": {
     "title": "Pack 30 Skin Ver1 Update 27.11",
@@ -832,20 +832,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-55-skin-ver2-27-11": {
     "title": "Pack 55 skin ver2 27.11",
@@ -862,20 +862,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ipa-nokey": {
     "title": "IPA NOKEY",
@@ -892,20 +892,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ipa-no-key-zoro": {
     "title": "IPA NO KEY ZORO",
@@ -922,20 +922,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ipa-tumadam-nokey": {
     "title": "IPA TUMADAM NOKEY",
@@ -952,20 +952,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tai-nguyen-s4": {
     "title": "Tài Nguyên S4",
@@ -982,20 +982,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-100-skin-3in1": {
     "title": "Mod 100 Skin 3IN1",
@@ -1012,20 +1012,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-5-skin-aov-hok": {
     "title": "Pack 5 Skin AOV + HOK",
@@ -1042,20 +1042,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "allanin-van-tam-kiem-android": {
     "title": "Allanin Vấn Tâm Kiếm Android",
@@ -1072,20 +1072,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "allanin-van-tam-kiem-ios": {
     "title": "Allanin Vấn Tâm Kiếm IOS",
@@ -1102,20 +1102,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ipa-aov": {
     "title": "IPA AoV",
@@ -1132,20 +1132,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "florentino-linh-tinh-he": {
     "title": "Florentino Lính Tinh Hệ",
@@ -1162,20 +1162,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ngo-khong-vo-tuong": {
     "title": "Ngộ Không Vô Tướng",
@@ -1192,20 +1192,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-billow-2-dang": {
     "title": "Android Billow 2 Dạng",
@@ -1222,20 +1222,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-billow-2-dang": {
     "title": "ios Billow 2 dạng",
@@ -1252,20 +1252,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-107-skin-nghialqtv": {
     "title": "Mod 107 Skin NghĩalqTV",
@@ -1282,20 +1282,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "nakroth-denjj": {
     "title": "Nakroth Denjj",
@@ -1312,20 +1312,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "nakroth-7-in-1": {
     "title": "Nakroth 7 IN 1",
@@ -1342,20 +1342,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "murad-6-in-1": {
     "title": "Murad 6 IN 1",
@@ -1372,20 +1372,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "map-aov-android": {
     "title": "Map AoV Android",
@@ -1402,20 +1402,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "get-key-android-aov": {
     "title": "Get Key Android AoV",
@@ -1432,20 +1432,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "aov-mod-ios": {
     "title": "AoV Mod IOS",
@@ -1462,20 +1462,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "aov-map-ios": {
     "title": "AoV Map IOS",
@@ -1492,20 +1492,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "get-key-ios": {
     "title": "Get Key IOS",
@@ -1522,20 +1522,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "65skinv6-2-12": {
     "title": "65SkinV6 2.12",
@@ -1552,20 +1552,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-6-skin-android-ios": {
     "title": "Pack 6 Skin Android - IOS",
@@ -1582,20 +1582,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-tamyn-ki-nguyen-ho-phach": {
     "title": "Android | Tamyn Kỉ Nguyên Hổ Phách",
@@ -1612,20 +1612,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-tamyn-ki-nguye-ho-phach": {
     "title": "IOS | Tamyn Kỉ Nguyê  Hổ Phách",
@@ -1642,20 +1642,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-billow-truc-hoa": {
     "title": "Android | Billow Trục Hoa",
@@ -1672,20 +1672,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-billow-truc-hoa": {
     "title": "IOS | Billow Trục Hoa",
@@ -1702,20 +1702,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-wukong-nhoc-ti-co-hop": {
     "title": "Android | Wukong Nhóc Tì Có Hộp",
@@ -1732,20 +1732,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-wukong-co-hop": {
     "title": "IOS WUKONG CÓ HỘP",
@@ -1762,20 +1762,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-20-skin-ver-8": {
     "title": "Pack 20 Skin Ver 8",
@@ -1792,20 +1792,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "link-moi": {
     "title": "Pack 10 Skin Hok - AoV",
@@ -1822,20 +1822,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-full-120-skin-3in1": {
     "title": "Mod Full 120 Skin 3IN1",
@@ -1852,20 +1852,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "20-skin-aov-hok": {
     "title": "20 Skin AoV - HoK",
@@ -1882,20 +1882,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "android-violet-sanrio": {
     "title": "ANDROID - VIOLET SANRIO",
@@ -1912,20 +1912,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ios-violet-sanrio": {
     "title": "IOS - VIOLET SANRIO",
@@ -1942,20 +1942,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "124-skin-vip": {
     "title": "124 Skin VIP",
@@ -1972,20 +1972,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "link-moi-2": {
     "title": "h",
@@ -2002,20 +2002,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "resources-update-10-12": {
     "title": "Resources Update 10.12",
@@ -2032,20 +2032,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "edras-van-tam-kiem-10-12-android": {
     "title": "EDRAS VẤN TÂM KIẾM 10.12 | ANDROID",
@@ -2062,20 +2062,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "edras-van-tam-kiem-ios-10-12": {
     "title": "EDRAS VẤN TÂM KIẾM | IOS 10.12",
@@ -2092,20 +2092,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-ki-nguyen-10-12-android": {
     "title": "TAMYN KI NGUYÊN 10.12 | ANDROID",
@@ -2122,20 +2122,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-ki-nguyen-10-12-ios": {
     "title": "TAMYN KỈ NGUYÊN 10.12 | IOS",
@@ -2152,20 +2152,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "violet-cloud-heaven-10-12-android": {
     "title": "Violet Cloud Heaven 10.12 | ANDROID",
@@ -2182,20 +2182,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "violet-cloud-heaven-10-12-ios": {
     "title": "VIOLET CLOUD HEAVEN 10.12 | IOS",
@@ -2212,20 +2212,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-35-skin-ver1-10-12": {
     "title": "Pack 35 Skin Ver1 10.12",
@@ -2242,20 +2242,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "camxa-update-10-12": {
     "title": "Camxa Update 10.12",
@@ -2272,20 +2272,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "billow-anh-vu-10-12-android": {
     "title": "BILLOW ẢNH VỤ 10.12 | ANDROID",
@@ -2302,20 +2302,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "billow-anh-vu-10-12-ios": {
     "title": "Billow Ảnh Vụ 10.12 | IOS",
@@ -2332,20 +2332,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-minato-android": {
     "title": "Tamyn Minato Android",
@@ -2362,20 +2362,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-minato-10-12-ios": {
     "title": "Tamyn Minato 10.12 | IOS",
@@ -2392,20 +2392,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-80-skin-ver-2-update-10-12": {
     "title": "Pack 80 Skin Ver 2 Update 10.12",
@@ -2422,20 +2422,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "allanin-van-tam-kiem-2-dang-android": {
     "title": "Allanin Vấn Tâm Kiếm 2 Dạng Android",
@@ -2452,20 +2452,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "allanin-vtk-full-2-dang-ios": {
     "title": "Allanin VTK Full 2 Dạng | IOS",
@@ -2482,20 +2482,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "hayate-ve-than-full-10-12": {
     "title": "Hayate Vệ Thần Full 10.12",
@@ -2512,20 +2512,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "nakroth-ve-than-full-10-12": {
     "title": "Nakroth Vệ Thần Full 10.12",
@@ -2542,20 +2542,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "billow-okarun-full-10-12": {
     "title": "Billow Okarun Full 10.12",
@@ -2572,20 +2572,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "pack-100-skin-ver-3": {
     "title": "PACK 100 SKIN VER 3",
@@ -2602,20 +2602,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "8skin-aov-hok": {
     "title": "8SKIN AOV HOK",
@@ -2632,20 +2632,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "wukong-vo-tuong-android": {
     "title": "WuKong Vô Tướng | Android",
@@ -2662,20 +2662,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "wukong-vo-tuong-ios": {
     "title": "Wukong VÔ TƯỚNG | IOS",
@@ -2692,20 +2692,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-robot-android": {
     "title": "Tamyn RoBOT android",
@@ -2722,20 +2722,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-robot-ios": {
     "title": "Tamyn Robot ios",
@@ -2752,20 +2752,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-vo-song-phi-tuong-android": {
     "title": "Tamyn Vô Song Phi Tướng | Android",
@@ -2782,20 +2782,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tamyn-vo-song-phi-tuong-ios": {
     "title": "Tamyn Vô Song Phi Tướng IoS",
@@ -2812,20 +2812,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "nakroth-7-in-1-2": {
     "title": "Nakroth 7 IN 1",
@@ -2842,20 +2842,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "125-skin-ver-5": {
     "title": "125 Skin  Ver 5",
@@ -2872,20 +2872,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "map-hok-android-full-quai": {
     "title": "MAP HOK ANDROID  FULL QUÁI",
@@ -2902,20 +2902,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "map-hok-ios-full-quai": {
     "title": "MAP HOK IOS FULL QUÁI",
@@ -2932,20 +2932,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "wk-nhoc-ti": {
     "title": "WK NHÓC TÌ",
@@ -2962,20 +2962,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "wk-nhoc-ti-ios": {
     "title": "WK NHÓC TÌ | IOS",
@@ -2992,20 +2992,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "aov-mod-2": {
     "title": "AOV MOD",
@@ -3022,20 +3022,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "aov-mod-3": {
     "title": "AOV MOD",
@@ -3052,20 +3052,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-pack-80-skin-ver-6": {
     "title": "MOD PACK 80 SKIN VER 6",
@@ -3082,20 +3082,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-500-skin-7-in-1": {
     "title": "MOD 500 SKIN 7 IN 1",
@@ -3112,20 +3112,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "map-hok-full-andoroid-ios": {
     "title": "MAP HOK Full Andoroid - IOS",
@@ -3142,20 +3142,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ipa-tumadam-nokey-2": {
     "title": "IPA TUMADAM NOKEY",
@@ -3172,20 +3172,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "hayate-4-in-1": {
     "title": "HAYATE 4 IN 1",
@@ -3202,20 +3202,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "butterfly-3-in-1": {
     "title": "BUTTERFLY 3 IN 1",
@@ -3232,20 +3232,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "ipa-zoro": {
     "title": "IPA ZORO",
@@ -3262,20 +3262,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-pack-65-skin-ver-8": {
     "title": "Mod Pack 65 Skin Ver 8",
@@ -3292,20 +3292,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "wukong-tom-android": {
     "title": "WUKONG TOM ANDROID",
@@ -3322,20 +3322,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "wukong-tom-ios": {
     "title": "WUKONG TOM IOS",
@@ -3352,20 +3352,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "omen-hiddan": {
     "title": "OMEN HIDDAN",
@@ -3382,20 +3382,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "flo-jerry": {
     "title": "FLO JERRY",
@@ -3412,20 +3412,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "full-600-skin-1-in-6": {
     "title": "FULL 600 SKIN 1 IN 6",
@@ -3442,20 +3442,20 @@ const pages = {
         "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
       },
       {
-        "type": "tiktok",
-        "label": "Follow TikTok",
-        "url": "https://www.tiktok.com/@ytb_nghialq_tv"
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
-        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "tai-nguyen-full-s4": {
     "title": "TÀI NGUYÊN FULL S4",
@@ -3473,19 +3473,19 @@ const pages = {
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
+        "label": "Tham gia nhóm Telegram 1",
         "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham gia nhóm Telegram",
+        "label": "Tham gia nhóm Telegram 2",
         "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "mod-100-skin": {
     "title": "Mod 100 SKIN",
@@ -3503,19 +3503,19 @@ const pages = {
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
+        "label": "Tham gia nhóm Telegram 1",
         "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham gia nhóm Telegram",
-        "url": "https://t.me/+WUjFSe95wpVlMGE1"
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "edras-van-tam-kiem-promaxx-android": {
     "title": "EDRAS VẤN TÂM KIẾM PROMAXX Android",
@@ -3533,19 +3533,19 @@ const pages = {
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
+        "label": "Tham gia nhóm Telegram 1",
         "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham gia nhóm Telegram",
+        "label": "Tham gia nhóm Telegram 2",
         "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ],
     "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
-    "followTikTok": "https://www.tiktok.com/@ytb_nghialq_tv",
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
-    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "edra-vtk-promaxxx-ios": {
     "title": "EDRA VTK PROMAXXX IOS",
@@ -3563,12 +3563,12 @@ const pages = {
       },
       {
         "type": "telegram",
-        "label": "Tham Gia Telegram",
+        "label": "Tham gia nhóm Telegram 1",
         "url": "https://t.me/+gI22PHmUi5xhMDA9"
       },
       {
         "type": "telegram",
-        "label": "Tham gia nhóm Telegram",
+        "label": "Tham gia nhóm Telegram 2",
         "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
     ]
@@ -3577,7 +3577,7 @@ const pages = {
 
 Object.keys(pages).forEach(function (key) {
   if (!pages[key].sub) pages[key].sub = DEFAULT_SUB;
-  if (!pages[key].followTikTok) pages[key].followTikTok = DEFAULT_TIKTOK;
   if (!pages[key].tele) pages[key].tele = DEFAULT_TELE;
+  if (!pages[key].tele2) pages[key].tele2 = DEFAULT_TELE_2;
   if (!pages[key].cyberMods) pages[key].cyberMods = CYBER_MODS_URL;
 });

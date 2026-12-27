@@ -1,12 +1,12 @@
 # SubUnlock Studio · NghĩaLQ TV
 
-Bản Full Premium Dark Mode có thêm **trang quản trị link bằng giao diện** (`admin.html`) cho GitHub Pages. Giữ nguyên 20 ID/URL mở khóa ban đầu và 14 quảng cáo TikTok trong `data/tiktok_ads.js`. Không cần Node.js, Firebase hay cơ sở dữ liệu.
+Bản Full Premium Dark Mode có thêm **trang quản trị link bằng giao diện** (`admin.html`) cho GitHub Pages. Quản lý các ID mở khóa trong `data.js` và các link quảng cáo trong `data/tiktok_ads.js`. Không cần Node.js, Firebase hay cơ sở dữ liệu.
 
 ## 1. Cài đặt lần đầu
 
 Đưa **toàn bộ nội dung bên trong thư mục `SubUnlock-main/`** lên chính repository đang chạy GitHub Pages. Giữ nguyên đường dẫn của các file và thư mục. Đảm bảo có cả các file mới `admin.html`, `admin.css`, `admin.js` và ba file trang công khai đã cập nhật `index.html`, `style.css`, `app.js`.
 
-Trang người dùng: `https://<owner>.github.io/<repository>/?id=hackmenuios`
+Trang người dùng: `https://<owner>.github.io/<repository>/?id=android-edras-van-tam-kiem`
 
 Trang quản trị: `https://<owner>.github.io/<repository>/admin.html`
 
@@ -16,7 +16,7 @@ Ví dụ nếu repository có tên `SubUnlock` và username là `nghialqtv`, đ�
 
 1. Mở `admin.html` → **Tạo link mới**.
 2. Nhập **Tên link**, **ID** (sẽ tạo `?id=...`), **Link đích** (địa chỉ sẽ mở sau khi hoàn thành nhiệm vụ).
-3. Chọn nền tảng: **YouTube, TikTok, Telegram, Discord, Facebook, Instagram, Zalo, Tùy chỉnh**. Có thể thêm 1–8 nhiệm vụ cho mỗi link, đổi tên, đổi đường dẫn, đảo thứ tự và xóa nhiệm vụ.
+3. Chọn nền tảng: **YouTube, Telegram 1, Telegram 2, Discord, Facebook, Instagram, Zalo, Tùy chỉnh**. Có thể thêm 1–8 nhiệm vụ cho mỗi link, đổi tên, đổi đường dẫn, đảo thứ tự và xóa nhiệm vụ.
 4. Xem bản xem trước ở bên phải. Chọn một trong hai cách cập nhật trang:
    - **Tải `data.js`**: tải file mới về rồi upload **đè** `data.js` tại thư mục gốc của repository. Không thay thế `data/tiktok_ads.js`.
    - **Đăng lên GitHub**: nhập GitHub username, repository, branch, cùng **fine-grained personal access token** có quyền `Contents: Read and write` trong đúng repository. Nhấn **Kiểm tra kết nối**, rồi **Đăng lên GitHub**.
@@ -26,7 +26,7 @@ Ví dụ nếu repository có tên `SubUnlock` và username là `nghialqtv`, đ�
 
 ## 3. Quản lý dữ liệu & an toàn
 
-- Trang quản trị mở và giữ nguyên 20 ID cũ cùng URL mở khóa, URL mặc định (`DEFAULT_SUB`, `DEFAULT_TIKTOK`, `DEFAULT_TELE`, `CYBER_MODS_URL`).
+- Trang quản trị mở và giữ nguyên các ID và URL mở khóa, cùng URL mặc định của hai kênh YouTube và hai nhóm Telegram.
 - Khi chỉnh sửa một ID cũ, link được cấu hình nhiệm vụ riêng. Những ID chưa được chỉnh vẫn sử dụng 4 nhiệm vụ truyền thống.
 - Khi xuất/đăng, hệ thống kiểm tra URL HTTP(S), ID và số lượng nhiệm vụ.
 - **Lưu bản nháp** chỉ lưu vào trình duyệt đang mở và có thể khôi phục, **không cập nhật GitHub**.
@@ -36,12 +36,12 @@ Ví dụ nếu repository có tên `SubUnlock` và username là `nghialqtv`, đ�
 ## 4. Trang mở khóa cho khách – HAI LƯỢT QUẢNG CÁO CỐ ĐỊNH
 
 - Giao diện công khai theo mẫu GET KEY AOV: nền đen Dark Mode, logo Liên Quân, thanh tiến độ, các thẻ nhiệm vụ Dark Mode tách biệt bằng khoảng cách, viền và bóng nổi; nút Mở Khóa Link Chính.
-- Mặc định có 4 nhiệm vụ theo thứ tự: Đăng Kí Kênh NghĩaLQ TV → Đăng Kí Kênh Cyber Mods → Follow TikTok → Tham Gia Telegram.
+- Mặc định có 4 nhiệm vụ theo thứ tự: Đăng Kí Kênh NghĩaLQ TV → Đăng Kí Kênh Cyber Mods → Tham gia nhóm Telegram 1 (nhóm cũ) → Tham gia nhóm Telegram 2 (nhóm mới).
 - **Quảng cáo lần 1:** nhấn Cyber Mods lần đầu sẽ mở đúng một quảng cáo. Quay lại trang và nhấn Cyber Mods lần nữa sẽ mở trang YouTube của kênh với tham số yêu cầu xác nhận đăng ký.
 - Các nhiệm vụ khác mở liên kết tương ứng; quay lại website thì nhiệm vụ được ghi nhận. **Không có quảng cáo chen giữa các nhiệm vụ.**
 - **Quảng cáo lần 2:** chỉ xuất hiện khi người dùng đã hoàn thành tất cả nhiệm vụ và nhấn **Mở Khóa Link Chính**. Sau khi xem quảng cáo, người dùng nhấn lại nút để mở link chính. Nếu danh sách quảng cáo trống, website bỏ qua quảng cáo và mở đích trực tiếp.
-- Tiến độ được lưu trong `sessionStorage` của tab hiện tại để giữ bước khi quay lại từ nền tảng bên ngoài. Tải lại trang sẽ reset về 0/4; phiên cũng tự reset sau 3 phút kể từ lúc tải trang. Quay lại từ YouTube/TikTok/Telegram trong vòng 3 phút vẫn giữ tiến độ.
-- **Quan trọng:** GitHub Pages tĩnh không thể xác minh YouTube đã subscribe, TikTok đã follow hay Telegram đã tham gia. Website chỉ ghi nhận người dùng đã mở liên kết nhiệm vụ và quay lại. Muốn xác thực thật cần API và quyền truy cập phù hợp.
+- Tiến độ được lưu trong `sessionStorage` của tab hiện tại để giữ bước khi quay lại từ nền tảng bên ngoài. Tải lại trang sẽ reset về 0/4; phiên cũng tự reset sau 3 phút kể từ lúc tải trang. Quay lại từ YouTube/Telegram trong vòng 3 phút vẫn giữ tiến độ.
+- **Quan trọng:** GitHub Pages tĩnh không thể xác minh người dùng đã đăng ký YouTube hay tham gia nhóm Telegram. Website chỉ ghi nhận người dùng đã mở liên kết nhiệm vụ và quay lại. Muốn xác thực thật cần API và quyền truy cập phù hợp.
 - Một số trình duyệt tích hợp hoặc chế độ riêng tư có thể hạn chế popup, sessionStorage hoặc universal links; không thể cam kết 100% trên mọi phiên bản.
 
 ## 5. Tình trạng kiểm thử
@@ -65,12 +65,9 @@ Ví dụ nếu repository có tên `SubUnlock` và username là `nghialqtv`, đ�
 - Giữ nguyên toàn bộ link hiện tại và không lưu GitHub token vào bất kỳ file nào.
 - Nên thường xuyên xuất data.js để có bản sao ngoài trình duyệt; IndexedDB vẫn có thể bị xóa khi xóa dữ liệu website.
 
-## Dữ liệu lớn (sharded data)
+## Dữ liệu đang dùng và bản lưu cũ
 
-Phiên bản này tải `data/manifest.json` và các file `data/part-00001.json`, ...; nếu chưa có manifest, trang vẫn sử dụng `data.js` cũ. Admin đăng nhiều file trong **một Git commit nguyên tử** thông qua Git Data API; tránh lỗi giới hạn 1 MB/file của Contents API. Mỗi phần dưới khoảng 750 KB. Trước lần đăng, hãy nhấn **Kiểm tra kết nối** để ghi nhận SHA manifest hiện tại; sau mỗi lần đăng hãy tải lại trang và kiểm tra kết nối lại. Chỉ dùng một admin tại một thời điểm; GitHub từ chối cập nhật non-fast-forward nếu có thay đổi đồng thời.
-
-**Triển khai:** Upload tất cả file mã nguồn mới (đặc biệt `data-loader.js`, `admin.js`, `admin.html`, `index.html` và `data.js`) lên GitHub trước; sau đó vào admin, kiểm tra kết nối rồi đăng. Không đặt GitHub token vào repository hoặc trong các file JS. Dữ liệu phân mảnh được tải song song khi mở website; rất nhiều file có thể ảnh hưởng tốc độ tải. Nên sao lưu repository trước khi dùng.
-
+Trang công khai và trang quản trị đọc danh sách link từ `data.js`. Thư mục `data/` còn chứa một bản danh sách cũ trong `part-00001.json`. Các nhiệm vụ Telegram đã được cập nhật trong cả hai danh sách. Khi tải dữ liệu hoặc đăng từ trang quản trị, các thay đổi tiếp theo được ghi vào `data.js`.
 
 ## Bản cập nhật Admin và quảng cáo (04/12/2026)
 - Admin có trình quản lý URL quảng cáo: thêm, sửa, xóa, đổi thứ tự; hỗ trợ tải riêng `data.js` và `tiktok_ads.js`.
