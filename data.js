@@ -3548,7 +3548,7 @@ const pages = {
     "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl"
   },
   "edra-vtk-promaxxx-ios": {
-    "title": "EDRA VTK PROMAXXX IOS",
+    "title": "EDRA VTK PROMAXXX I",
     "unlock": "https://oklink.cfd/89qWb",
     "tasks": [
       {
@@ -3578,7 +3578,7 @@ const pages = {
     "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   },
   "allain-vtk-ios": {
-    "title": "Allain VTK IOS",
+    "title": "Allain VTK ANDROID",
     "unlock": "https://oklink.cfd/ar",
     "tasks": [
       {
@@ -3601,7 +3601,11 @@ const pages = {
         "label": "Tham gia nhóm Telegram 2",
         "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
-    ]
+    ],
+    "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
+    "tele": "https://t.me/+gI22PHmUi5xhMDA9",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl",
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   }
 };
 
