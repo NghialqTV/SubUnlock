@@ -3577,8 +3577,8 @@ const pages = {
     "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl",
     "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   },
-  "allain-vtk-android": {
-    "title": "Allain VTK ANDROID",
+  "allain-vtk-ios": {
+    "title": "Allain VTK IOS",
     "unlock": "https://oklink.cfd/ar",
     "tasks": [
       {
