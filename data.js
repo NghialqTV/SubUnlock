@@ -3849,7 +3849,7 @@ const pages = {
   },
   "resiurces-31-12": {
     "title": "RESIURCES 31.12",
-    "unlock": "https://nghialqtv.github.io/SubUnlock/index.html?id=resources-31-12",
+    "unlock": "https://oklink.cfd/E8II",
     "tasks": [
       {
         "type": "youtube",
@@ -3871,7 +3871,11 @@ const pages = {
         "label": "Tham gia nhóm Telegram 2",
         "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
-    ]
+    ],
+    "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
+    "tele": "https://t.me/+gI22PHmUi5xhMDA9",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl",
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   }
 };
 
