@@ -3876,6 +3876,32 @@ const pages = {
     "tele": "https://t.me/+gI22PHmUi5xhMDA9",
     "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl",
     "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+  },
+  "mod-skin-map-ios": {
+    "title": "MOD SKIN  - MAP IOS",
+    "unlock": "https://oklink.cfd/XHK",
+    "tasks": [
+      {
+        "type": "youtube",
+        "label": "Đăng Kí Kênh NghĩaLQ TV",
+        "url": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg"
+      },
+      {
+        "type": "youtube",
+        "label": "Đăng Kí Kênh Cyber Mods",
+        "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+      },
+      {
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+      },
+      {
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
+      }
+    ]
   }
 };
 
