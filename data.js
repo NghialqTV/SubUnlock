@@ -4051,11 +4051,45 @@ const pages = {
         "label": "Tham gia nhóm Telegram 2",
         "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
       }
-    ]
+    ],
+    "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
+    "tele": "https://t.me/+gI22PHmUi5xhMDA9",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl",
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
   },
   "billow-hok-android": {
     "title": "BILLOW HOK ANDROID",
     "unlock": "https://oklink.cfd/JhsgH",
+    "tasks": [
+      {
+        "type": "youtube",
+        "label": "Đăng Kí Kênh NghĩaLQ TV",
+        "url": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg"
+      },
+      {
+        "type": "youtube",
+        "label": "Đăng Kí Kênh Cyber Mods",
+        "url": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+      },
+      {
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 1",
+        "url": "https://t.me/+gI22PHmUi5xhMDA9"
+      },
+      {
+        "type": "telegram",
+        "label": "Tham gia nhóm Telegram 2",
+        "url": "https://t.me/+k2Y9FZxIdaM4NjRl"
+      }
+    ],
+    "sub": "https://youtube.com/@nghiatv_04?si=as_Caho0FZASI8Yg",
+    "tele": "https://t.me/+gI22PHmUi5xhMDA9",
+    "tele2": "https://t.me/+k2Y9FZxIdaM4NjRl",
+    "cyberMods": "https://youtube.com/@cyber_aov?si=bHs6leUzcdTxPpPb"
+  },
+  "billow-hok-ios": {
+    "title": "BILLOW HOK IOS",
+    "unlock": "https://oklink.cfd/0blfHy",
     "tasks": [
       {
         "type": "youtube",
